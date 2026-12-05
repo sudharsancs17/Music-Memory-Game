@@ -51,3 +51,6 @@ Open `index.html` in any modern browser.
 
 ## Host on GitHub Pages
 Settings > Pages > Deploy from a branch > `main` / `(root)`.
+
+## License
+MIT. See [LICENSE](LICENSE).
