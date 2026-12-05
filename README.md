@@ -4,6 +4,8 @@ A Simon-style memory game built with plain HTML, CSS and JavaScript. No build st
 
 Watch the four glowing pads (Pulse, Beat, Vibe, Wave), listen to the tones, then repeat the sequence. Every round adds one more step.
 
+![Music Memory gameplay](assets/screenshot.png)
+
 ## Features
 - Four 3D pads with unique Web Audio tones
 - Easy, Medium and Hard playback speeds
