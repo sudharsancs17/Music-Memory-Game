@@ -11,10 +11,15 @@ Watch the four glowing pads (Pulse, Beat, Vibe, Wave), listen to the tones, then
 - Pause, replay sequence, restart, sound toggle, countdown, level-up animation
 - Keyboard (1-4, P) and touch support, responsive layout
 
+## Project structure
+```
+index.html      page markup
+css/style.css   all styling and animations
+js/script.js    game logic, audio and storage
+```
+
 ## Run locally
 Open `index.html` in any modern browser.
 
 ## Host on GitHub Pages
-1. Push `index.html` and `README.md` to a repository.
-2. Go to Settings > Pages, choose the `main` branch and the `/ (root)` folder, then save.
-3. The game goes live at `https://<your-username>.github.io/<repo-name>/`.
+Settings > Pages > Deploy from a branch > `main` / `(root)`.
