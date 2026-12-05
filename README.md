@@ -13,6 +13,12 @@ Watch the four glowing pads (Pulse, Beat, Vibe, Wave), listen to the tones, then
 - Pause, replay sequence, restart, sound toggle, countdown, level-up animation
 - Keyboard (1-4, P) and touch support, responsive layout
 
+## How to play
+1. Pick a difficulty and press **Start Game**.
+2. Watch the pads light up and listen to each tone.
+3. When the centre says **Your turn**, repeat the sequence in the same order.
+4. Each cleared round adds one more step. A wrong pad ends the game.
+
 ## Project structure
 ```
 index.html      page markup
