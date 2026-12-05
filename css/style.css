@@ -1,3 +1,9 @@
+/* ==========================================================================
+   MUSIC MEMORY - NEON RHYTHM CHALLENGE  |  css/style.css
+   --------------------------------------------------------------------------
+   Sections: tokens, header, buttons, glass panels, difficulty switch,
+   3D pads, centre hub, overlays, dashboard, modals, responsive rules.
+   ========================================================================== */
 /* Layout: gaming dashboard. Left: tilted 3D pad deck with controls. Right: glass dashboard, progress bars, career stats. Mobile: HUD strip, deck, controls, then panels. */
 :root{
   color-scheme:dark;
