@@ -27,6 +27,15 @@ Watch the four glowing pads (Pulse, Beat, Vibe, Wave), listen to the tones, then
 | `R` | Replay the sequence |
 | `Esc` | Close a popup |
 
+## Difficulty
+| Mode | Pad lit for | Gap between pads | Score multiplier |
+| --- | --- | --- | --- |
+| Easy | 720 ms | 320 ms | x1 |
+| Medium | 480 ms | 220 ms | x1.5 |
+| Hard | 300 ms | 120 ms | x2 |
+
+Every 3 rounds you level up and playback gets about 8% faster.
+
 ## Project structure
 ```
 index.html      page markup
