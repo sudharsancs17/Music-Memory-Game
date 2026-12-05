@@ -230,7 +230,9 @@ function updateProgress(){
   bind('seqTxt', shown + ' / ' + total);
   bind('inpTxt', S.inputIdx + ' / ' + total);
 }
+const BASE_TITLE = document.title;
 function renderAll(){
+  document.title = S.score > 0 ? S.score + ' pts | ' + BASE_TITLE : BASE_TITLE;
   bind('score', S.score);
   bind('level', S.level);
   bind('round', S.round);
