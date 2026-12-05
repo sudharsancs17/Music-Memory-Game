@@ -41,6 +41,7 @@ body{
 #fx{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
 .app{position:relative;z-index:1;max-width:1180px;margin:0 auto}
 button{font:inherit;color:inherit}
+::selection{background:rgba(34,230,255,.35);color:#fff}
 :focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
 
 /* header */
