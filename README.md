@@ -19,6 +19,14 @@ Watch the four glowing pads (Pulse, Beat, Vibe, Wave), listen to the tones, then
 3. When the centre says **Your turn**, repeat the sequence in the same order.
 4. Each cleared round adds one more step. A wrong pad ends the game.
 
+## Controls
+| Input | Action |
+| --- | --- |
+| `1` `2` `3` `4` or tap | Press Pulse, Beat, Vibe, Wave |
+| `P` | Pause or resume |
+| `R` | Replay the sequence |
+| `Esc` | Close a popup |
+
 ## Project structure
 ```
 index.html      page markup
