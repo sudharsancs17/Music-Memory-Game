@@ -68,6 +68,7 @@ function setBtn(btn, icon, label, longLabel){
 /* ---------- audio ---------- */
 let ctx = null, master = null;
 const voices = new Set();
+/** Create the AudioContext on first use (browsers need a user gesture first). */
 function ensureAudio(){
   try {
     if (!ctx) {
@@ -82,11 +83,13 @@ function ensureAudio(){
     if (ctx.state === 'suspended' && !S.paused) ctx.resume();
   } catch (e) {}
 }
+/** Fade out every playing tone so sounds never overlap. */
 function stopVoices(){
   if (!ctx) return;
   const t = ctx.currentTime;
   voices.forEach(v => v.stop(t));
 }
+/** Play one oscillator note: { freq, type, vol, dur, at, slideTo, lp }. */
 function tone(o){
   if (!ctx || !store.sound) return;
   const dur = Math.max(.12, o.dur || .3);
@@ -117,12 +120,14 @@ function tone(o){
   voices.add(v);
   osc.onended = () => { voices.delete(v); try { osc.disconnect(); g.disconnect(); } catch (e) {} };
 }
+/** Play the unique tone of pad i for ms milliseconds. */
 function playPad(i, ms){
   if (!ctx) return;
   stopVoices();
   const p = PADS[i];
   tone({ freq:p.freq, type:p.wave, vol:p.gain, dur:ms / 1000, lp:p.lp });
 }
+/** Short feedback sounds: tick, go, win, level, bad. */
 function sfx(kind){
   if (!ctx) return;
   stopVoices();
