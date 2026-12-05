@@ -36,6 +36,9 @@ Watch the four glowing pads (Pulse, Beat, Vibe, Wave), listen to the tones, then
 
 Every 3 rounds you level up and playback gets about 8% faster.
 
+## Scoring
+Each cleared round scores `(40 + 12 x sequence length) x difficulty multiplier x (1 + 0.15 x (level - 1))`, rounded. Your best score for each difficulty is saved in the browser with `localStorage`.
+
 ## Project structure
 ```
 index.html      page markup
