@@ -13,7 +13,7 @@ Watch the four glowing pads (Pulse, Beat, Vibe, Wave), listen to the tones, then
 - Easy, Medium and Hard playback speeds
 - Score, personal best per difficulty and statistics, saved in localStorage
 - Pause, replay sequence, restart, sound toggle, countdown, level-up animation
-- Keyboard (1-4, P) and touch support, responsive layout
+- Keyboard (1-4, P, R) and touch support, responsive layout
 
 ## How to play
 1. Pick a difficulty and press **Start Game**.
@@ -43,9 +43,14 @@ Each cleared round scores `(40 + 12 x sequence length) x difficulty multiplier x
 
 ## Project structure
 ```
-index.html      page markup
-css/style.css   all styling and animations
-js/script.js    game logic, audio and storage
+index.html            page markup
+css/style.css         all styling and animations
+js/script.js          game logic, audio and storage
+assets/favicon.svg    tab icon and app icon
+assets/screenshot.png gameplay screenshot used in this README
+manifest.webmanifest  web app manifest
+CHANGELOG.md          release notes
+LICENSE               MIT license
 ```
 
 ## Run locally
