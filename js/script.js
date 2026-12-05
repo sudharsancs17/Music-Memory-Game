@@ -353,6 +353,7 @@ async function roundComplete(){
 }
 async function wrongPress(i){
   const t = S.token;
+  try { if (navigator.vibrate) navigator.vibrate([120, 60, 180]); } catch (e) {}
   setState('busy');
   clearTimeout(litTimers[i]);
   pads[i].classList.add('wrong');
