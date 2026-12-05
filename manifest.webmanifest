@@ -1,0 +1,12 @@
+{
+  "name": "Music Memory - Neon Rhythm Challenge",
+  "short_name": "Music Memory",
+  "description": "A Simon-style memory game with glowing 3D pads and musical tones.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#06050d",
+  "theme_color": "#06050d",
+  "icons": [
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
