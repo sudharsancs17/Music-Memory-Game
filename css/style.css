@@ -115,6 +115,7 @@ h1{margin:0;font:900 clamp(20px,4.2vw,30px)/1.05 var(--font-d);letter-spacing:.1
   transition:filter .12s,transform .08s,box-shadow .08s;
   touch-action:manipulation;user-select:none;-webkit-user-select:none;
 }
+.pad:focus-visible{outline:3px solid #fff;outline-offset:5px}
 .pad::before{content:"";position:absolute;inset:4% 5% 54% 5%;border-radius:inherit;background:linear-gradient(180deg,rgba(255,255,255,.42),rgba(255,255,255,0));opacity:.6;pointer-events:none}
 .pad[data-i="0"]{--ox:-10px;--oy:-10px}
 .pad[data-i="1"]{--c:#ff3355;--lo:#8f0f27;--hi:#ffb9c5;--glow:rgba(255,61,90,.95);--glow2:rgba(255,61,90,.35);--ink:#3a0410;border-radius:9% 42% 9% 9%;--ox:10px;--oy:-10px}
