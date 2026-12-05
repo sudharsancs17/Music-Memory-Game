@@ -1,3 +1,10 @@
+/* ==========================================================================
+   MUSIC MEMORY - NEON RHYTHM CHALLENGE  |  js/script.js
+   --------------------------------------------------------------------------
+   Structure: config, storage (localStorage), state, Web Audio tones, pause-aware
+   timing helpers, UI helpers, game flow (countdown, playback, input checking,
+   scoring, game over), modals, event wiring and the background particles.
+   ========================================================================== */
 (() => {
 'use strict';
 const $ = s => document.querySelector(s);
