@@ -2,6 +2,8 @@
 
 A Simon-style memory game built with plain HTML, CSS and JavaScript. No build step and no dependencies.
 
+**Play it:** https://sudharsancs17.github.io/Music-Memory-Game/ (needs GitHub Pages turned on in Settings > Pages)
+
 Watch the four glowing pads (Pulse, Beat, Vibe, Wave), listen to the tones, then repeat the sequence. Every round adds one more step.
 
 ![Music Memory gameplay](assets/screenshot.png)
