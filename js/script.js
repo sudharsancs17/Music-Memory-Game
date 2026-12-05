@@ -495,6 +495,7 @@ document.addEventListener('keydown', e => {
   if (e.repeat) return;
   if (e.key.length === 1 && '1234'.indexOf(e.key) > -1) { handlePress('1234'.indexOf(e.key)); return; }
   if (e.key === 'p' || e.key === 'P') { if (S.paused) resume(); else pause(); }
+  if (e.key === 'r' || e.key === 'R') replay();
 });
 document.addEventListener('visibilitychange', () => { if (document.hidden) pause(); });
 
